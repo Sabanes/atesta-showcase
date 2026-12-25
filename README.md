@@ -2,7 +2,7 @@
 
 An iPhone app that finds the cheapest fuel near you in mainland Portugal, using official prices from DGEG, the national energy authority.
 
-[App Store](https://apps.apple.com/pt/app/atesta-abastece-por-menos/id6825085982) · [Website](https://atesta.pt)
+[App Store](https://apps.apple.com/pt/app/atesta-abastece-por-menos/id6825085982) · [Website](https://atesta.tsera.agency)
 
 ![Atesta App Store screenshots](images/atesta.jpg)
 
