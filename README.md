@@ -19,14 +19,10 @@ An iPhone app that finds the cheapest fuel near you in mainland Portugal, using 
 
 ## How it works
 
-```mermaid
-flowchart LR
-  DGEG[DGEG price data] -->|every 15 min| W[Cloudflare Worker]
-  W -->|only what changed| DB[(D1 database)]
-  DB --> API[Cached JSON API]
-  API --> App[Expo iPhone app]
-  W -->|price drops| Push[Expo Push] --> App
-```
+1. Every 15 minutes, a Cloudflare Worker fetches the latest DGEG prices.
+2. It saves only what changed to a D1 database.
+3. It rebuilds the cached JSON that the app downloads.
+4. When a price drops, it checks the alerts and notifies phones through Expo Push.
 
 | Part | Built with |
 |---|---|
