@@ -4,7 +4,7 @@ An iPhone app that finds the cheapest fuel near you in mainland Portugal, using 
 
 [App Store](https://apps.apple.com/pt/app/atesta-abastece-por-menos/id6825085982) · [Website](https://atesta.tsera.agency)
 
-![Atesta App Store screenshots](images/atesta.jpg)
+![Atesta App Store screenshots](images/atesta-app.jpg)
 
 > This repo describes how Atesta works. The source code is private because it's a live product, but I'm happy to walk through it on a call.
 
